@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="InnerLight - Professional therapy and mental wellness services. You don't have to navigate this alone.">
+    <title>InnerLight - Professional Therapy & Mental Wellness</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2" fill="none"/>
+                    <path d="M16 10C16 10 12 14 12 16C12 18.2091 13.7909 20 16 20C18.2091 20 20 18.2091 20 16C20 14 16 10 16 10Z" fill="currentColor"/>
+                </svg>
+                <span>InnerLight</span>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link" data-page="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-page="about">About</a></li>
+                <li><a href="#services" class="nav-link" data-page="services">Services</a></li>
+                <li><a href="#blog" class="nav-link" data-page="blog">Blog</a></li>
+                <li><a href="#contact" class="nav-link" data-page="contact">Contact</a></li>
+                <li><a href="#dashboard" class="nav-link" id="dashboardLink" data-page="dashboard" style="display: none;">Dashboard</a></li>
+                <li class="auth-buttons">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <svg id="sunIcon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="10" cy="10" r="4" fill="currentColor"/>
+                            <path d="M10 1V3M10 17V19M19 10H17M3 10H1M16.364 3.636L14.95 5.05M5.05 14.95L3.636 16.364M16.364 16.364L14.95 14.95M5.05 5.05L3.636 3.636" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <svg id="moonIcon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+                            <path d="M17 10.5C16.1 14.8 12.4 18 8 18C3.6 18 0 14.4 0 10C0 5.6 3.2 1.9 7.5 1C6.6 2.1 6 3.5 6 5C6 8.3 8.7 11 12 11C13.5 11 14.9 10.4 16 9.5C16.6 9.8 16.8 10.1 17 10.5Z" fill="currentColor"/>
+                        </svg>
+                    </button>
+                    <button class="btn-secondary" id="loginBtn">Log In</button>
+                    <button class="btn-primary" id="signupBtn">Get Started</button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Homepage -->
+    <section id="home" class="page active">
+        <!-- Hero Section -->
+        <div class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="fade-in">You Don't Have to Navigate This Alone.</h1>
+                    <p class="hero-subtitle fade-in-delay">Professional, compassionate therapy to help you find clarity, healing, and peace. Whether you're experiencing anxiety, stress, or just need someone to talk to, we're here for you.</p>
+                    <div class="hero-buttons fade-in-delay-2">
+                        <button class="btn-primary btn-large" data-page="contact">Book a Session</button>
+                        <button class="btn-secondary btn-large" id="heroSignupBtn">Get Started</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Therapist Introduction -->
+        <div class="section therapist-intro">
+            <div class="container">
+                <div class="intro-grid">
+                    <div class="intro-image">
+                        <div class="placeholder-image" style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=600&fit=crop'); background-size: cover; background-position: center;">
+                        </div>
+                    </div>
+                    <div class="intro-text">
+                        <h2>Meet Dr. Sarah Mitchell</h2>
+                        <p class="subtitle">Licensed Clinical Psychologist</p>
+                        <p>With over 12 years of experience, I'm dedicated to creating a safe, non-judgmental space where you can explore your thoughts, feelings, and experiences. My approach is warm, collaborative, and tailored to your unique needs.</p>
+                        <p>Whether you're dealing with anxiety, navigating life transitions, or simply seeking personal growth, I'm here to support you every step of the way.</p>
+                        <button class="btn-secondary" data-page="about">Learn More About Me</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Services Preview -->
+        <div class="section services-preview">
+            <div class="container">
+                <div class="section-header">
+                    <h2>How I Can Help</h2>
+                    <p>Specialized therapy services designed to support your mental wellness journey</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&h=400&fit=crop');"></div>
+                        <div class="service-card-content">
+                            <h3>Individual Therapy</h3>
+                            <p>One-on-one sessions focused on your personal growth, mental health, and wellbeing.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600&h=400&fit=crop');"></div>
+                        <div class="service-card-content">
+                            <h3>Couples Therapy</h3>
+                            <p>Strengthen your relationship through improved communication and deeper understanding.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1544027993-37dbfe43562a?w=600&h=400&fit=crop');"></div>
+                        <div class="service-card-content">
+                            <h3>Trauma Therapy</h3>
+                            <p>Evidence-based approaches to help you process and heal from traumatic experiences.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?w=600&h=400&fit=crop');"></div>
+                        <div class="service-card-content">
+                            <h3>Online Sessions</h3>
+                            <p>Convenient, secure virtual therapy from the comfort of your own space.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-cta">
+                    <button class="btn-primary" data-page="services">View All Services</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="section testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <h2>What Clients Say</h2>
+                    <p>Anonymous testimonials from people who've found support through therapy</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar" style="background-image: url('https://i.pravatar.cc/150?img=1');"></div>
+                        <div class="quote-icon">"</div>
+                        <p class="testimonial-text">I was hesitant about therapy at first, but Dr. Mitchell made me feel so comfortable. She's helped me understand my anxiety and develop real tools to manage it. I actually look forward to our sessions now.</p>
+                        <p class="testimonial-author">— A.M., 28</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar" style="background-image: url('https://i.pravatar.cc/150?img=5');"></div>
+                        <div class="quote-icon">"</div>
+                        <p class="testimonial-text">After years of struggling with burnout, I finally feel like myself again. The support and guidance I received here changed my life. I can't recommend this practice enough.</p>
+                        <p class="testimonial-author">— J.K., 35</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar" style="background-image: url('https://i.pravatar.cc/150?img=9');"></div>
+                        <div class="quote-icon">"</div>
+                        <p class="testimonial-text">Finding a therapist who truly listens and understands is rare. The online sessions are so convenient, and I never feel rushed. This has been exactly what I needed.</p>
+                        <p class="testimonial-author">— R.T., 31</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Page -->
+    <section id="about" class="page">
+        <div class="page-hero">
+            <div class="container">
+                <h1>About Dr. Sarah Mitchell</h1>
+                <p class="page-subtitle">Creating a space for healing, growth, and authentic connection</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <div class="placeholder-image large" style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=700&h=700&fit=crop'); background-size: cover; background-position: center;">
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <h2>My Journey to Therapy</h2>
+                        <p>I've always believed that everyone deserves a safe space to be heard, understood, and supported. After completing my doctorate in Clinical Psychology at Stanford University, I spent years working in various settings before opening my private practice in 2018.</p>
+                        <p>My own experiences navigating life's challenges taught me the transformative power of therapy. I understand how difficult it can be to reach out for help, and I'm honored to walk alongside my clients as they work toward healing and growth.</p>
+                        <p>Beyond my professional training, I'm a person who values authenticity, compassion, and the belief that change is always possible. I'm here not as an expert with all the answers, but as a guide and partner in your journey.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section credentials">
+            <div class="container">
+                <h2>Credentials & Training</h2>
+                <div class="credentials-grid">
+                    <div class="credential-item">
+                        <h3>Education</h3>
+                        <ul>
+                            <li>Ph.D. in Clinical Psychology, Stanford University</li>
+                            <li>M.A. in Counseling Psychology, UC Berkeley</li>
+                            <li>B.A. in Psychology, UCLA</li>
+                        </ul>
+                    </div>
+                    <div class="credential-item">
+                        <h3>Certifications</h3>
+                        <ul>
+                            <li>Licensed Clinical Psychologist (CA #PSY12345)</li>
+                            <li>Certified in EMDR Therapy</li>
+                            <li>Trauma-Focused Cognitive Behavioral Therapy</li>
+                        </ul>
+                    </div>
+                    <div class="credential-item">
+                        <h3>Specializations</h3>
+                        <ul>
+                            <li>Anxiety & Depression</li>
+                            <li>Trauma & PTSD</li>
+                            <li>Relationship Issues</li>
+                            <li>Life Transitions</li>
+                        </ul>
+                    </div>
+                    <div class="credential-item">
+                        <h3>Professional Memberships</h3>
+                        <ul>
+                            <li>American Psychological Association (APA)</li>
+                            <li>California Psychological Association</li>
+                            <li>International Society for Traumatic Stress Studies</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section philosophy">
+            <div class="container">
+                <div class="philosophy-content">
+                    <h2>My Therapy Philosophy</h2>
+                    <div class="philosophy-text">
+                        <p>I believe that you are the expert on your own life. My role isn't to tell you what to do or fix you—because you're not broken. Instead, I'm here to provide a supportive, non-judgmental space where you can explore your thoughts and feelings, gain new perspectives, and discover your own path forward.</p>
+                        <p>My approach is integrative, drawing from various evidence-based practices including Cognitive Behavioral Therapy (CBT), mindfulness techniques, and trauma-informed care. But more than any specific technique, I believe the therapeutic relationship itself is what creates lasting change.</p>
+                        <p>I work collaboratively with each client, tailoring our sessions to your unique needs, goals, and experiences. Whether you're dealing with a specific challenge or seeking general personal growth, we'll work together at a pace that feels right for you.</p>
+                        <div class="philosophy-values">
+                            <div class="value-item">
+                                <h4>Compassion</h4>
+                                <p>Everyone deserves kindness, especially from themselves</p>
+                            </div>
+                            <div class="value-item">
+                                <h4>Authenticity</h4>
+                                <p>Real healing happens when we can be our true selves</p>
+                            </div>
+                            <div class="value-item">
+                                <h4>Empowerment</h4>
+                                <p>You have the strength to create meaningful change</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Page -->
+    <section id="services" class="page">
+        <div class="page-hero">
+            <div class="container">
+                <h1>Services & Pricing</h1>
+                <p class="page-subtitle">Comprehensive mental health support tailored to your needs</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="container">
+                <div class="services-detailed">
+                    <div class="service-detail-card">
+                        <div class="service-detail-header">
+                            <div class="service-detail-icon">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M24 12C24 12 18 18 18 24C18 28.4183 21.5817 32 26 32C30.4183 32 34 28.4183 34 24C34 18 28 12 24 12Z" fill="currentColor" opacity="0.2"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Individual Therapy</h3>
+                                <p class="price">$150 per 50-minute session</p>
+                            </div>
+                        </div>
+                        <div class="service-detail-content">
+                            <p>One-on-one therapy sessions provide a confidential space to work through personal challenges, develop coping strategies, and achieve your mental health goals.</p>
+                            <h4>Best for:</h4>
+                            <ul>
+                                <li>Anxiety and stress management</li>
+                                <li>Depression and mood disorders</li>
+                                <li>Life transitions and adjustments</li>
+                                <li>Self-esteem and personal growth</li>
+                                <li>Work-related stress and burnout</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-detail-card">
+                        <div class="service-detail-header">
+                            <div class="service-detail-icon">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 24C12 17.3726 17.3726 12 24 12C30.6274 12 36 17.3726 36 24C36 30.6274 30.6274 36 24 36C17.3726 36 12 30.6274 12 24Z" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M18 24C18 20.6863 20.6863 18 24 18C27.3137 18 30 20.6863 30 24C30 27.3137 27.3137 30 24 30C20.6863 30 18 27.3137 18 24Z" fill="currentColor" opacity="0.2"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Couples Therapy</h3>
+                                <p class="price">$180 per 60-minute session</p>
+                            </div>
+                        </div>
+                        <div class="service-detail-content">
+                            <p>Work together to strengthen your relationship, improve communication, and navigate challenges as a team.</p>
+                            <h4>Best for:</h4>
+                            <ul>
+                                <li>Communication difficulties</li>
+                                <li>Conflict resolution</li>
+                                <li>Trust and intimacy issues</li>
+                                <li>Pre-marital counseling</li>
+                                <li>Life transitions as a couple</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-detail-card">
+                        <div class="service-detail-header">
+                            <div class="service-detail-icon">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 20C12 18.8954 12.8954 18 14 18H34C35.1046 18 36 18.8954 36 20V34C36 35.1046 35.1046 36 34 36H14C12.8954 36 12 35.1046 12 34V20Z" stroke="currentColor" stroke-width="2"/>
+                                    <rect x="12" y="18" width="24" height="18" rx="2" fill="currentColor" opacity="0.2"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Trauma Therapy</h3>
+                                <p class="price">$160 per 50-minute session</p>
+                            </div>
+                        </div>
+                        <div class="service-detail-content">
+                            <p>Evidence-based trauma treatment using EMDR and other specialized approaches to help you process difficult experiences and reclaim your life.</p>
+                            <h4>Best for:</h4>
+                            <ul>
+                                <li>Post-traumatic stress disorder (PTSD)</li>
+                                <li>Childhood trauma</li>
+                                <li>Acute stress reactions</li>
+                                <li>Complex trauma</li>
+                                <li>Grief and loss</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-detail-card">
+                        <div class="service-detail-header">
+                            <div class="service-detail-icon">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="14" y="14" width="20" height="20" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <rect x="14" y="14" width="20" height="20" rx="2" fill="currentColor" opacity="0.2"/>
+                                    <circle cx="24" cy="24" r="3" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Online Sessions</h3>
+                                <p class="price">Same rates as in-person</p>
+                            </div>
+                        </div>
+                        <div class="service-detail-content">
+                            <p>All services are available via secure, HIPAA-compliant video sessions. Receive the same quality care from anywhere in California.</p>
+                            <h4>Benefits:</h4>
+                            <ul>
+                                <li>Convenience and flexibility</li>
+                                <li>No commute required</li>
+                                <li>Comfort of your own space</li>
+                                <li>Same therapeutic relationship</li>
+                                <li>Secure and confidential</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section faq-section">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Is what we discuss confidential?</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, absolutely. Everything you share in therapy is confidential and protected by law. The only exceptions are if you're at risk of harming yourself or others, if there's suspected abuse of a child or vulnerable adult, or if I'm legally required by a court order. I take your privacy very seriously.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How long are sessions?</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Individual and trauma therapy sessions are 50 minutes long. Couples therapy sessions are 60 minutes. We can discuss different session lengths if needed to best support your goals.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Do you accept insurance?</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>I'm currently an out-of-network provider, but I can provide you with a superbill (detailed receipt) that you can submit to your insurance company for potential reimbursement. Many insurance plans cover a portion of out-of-network therapy.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What's your cancellation policy?</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>I understand that life happens. Please provide at least 24 hours notice if you need to cancel or reschedule. Cancellations with less than 24 hours notice will be charged the full session fee, except in cases of emergency.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How do online sessions work?</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Online sessions are conducted through a secure, HIPAA-compliant video platform. You'll receive a private link before your session. All you need is a device with a camera and microphone, and a private space where you feel comfortable talking.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How many sessions will I need?</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>This varies for everyone. Some people find what they need in a few sessions, while others benefit from longer-term support. We'll regularly check in about your progress and goals, and you're always free to end therapy when it feels right for you.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Page -->
+    <section id="blog" class="page">
+        <div class="page-hero">
+            <div class="container">
+                <h1>Wellness Insights</h1>
+                <p class="page-subtitle">Resources, tips, and perspectives on mental health and personal growth</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="container">
+                <div class="blog-categories">
+                    <span class="category-tag" data-category="all">All Posts</span>
+                    <span class="category-tag" data-category="mindfulness">Mindfulness</span>
+                    <span class="category-tag" data-category="anxiety">Anxiety</span>
+                    <span class="category-tag" data-category="relationships">Relationships</span>
+                    <span class="category-tag" data-category="self-care">Self-Care</span>
+                </div>
+
+                <div class="blog-grid">
+                    <article class="blog-card" data-categories="mindfulness,self-care">
+                        <div class="blog-image" style="background-image: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&h=400&fit=crop'); background-size: cover; background-position: center;">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>January 15, 2026</span>
+                                <span>•</span>
+                                <span>5 min read</span>
+                            </div>
+                            <h3>5 Simple Mindfulness Practices for Busy Lives</h3>
+                            <p class="blog-excerpt">Discover practical mindfulness techniques that fit seamlessly into your daily routine, even when time feels scarce.</p>
+                            <a href="#" class="read-more">Read more →</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-categories="anxiety">
+                        <div class="blog-image" style="background-image: url('https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=600&h=400&fit=crop'); background-size: cover; background-position: center;">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>January 8, 2026</span>
+                                <span>•</span>
+                                <span>7 min read</span>
+                            </div>
+                            <h3>Understanding Anxiety: What Your Body Is Trying to Tell You</h3>
+                            <p class="blog-excerpt">Learn to recognize anxiety's signals and develop a compassionate relationship with your nervous system.</p>
+                            <a href="#" class="read-more">Read more →</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-categories="relationships">
+                        <div class="blog-image" style="background-image: url('https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600&h=400&fit=crop'); background-size: cover; background-position: center;">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>December 28, 2025</span>
+                                <span>•</span>
+                                <span>6 min read</span>
+                            </div>
+                            <h3>The Art of Difficult Conversations in Relationships</h3>
+                            <p class="blog-excerpt">Navigate challenging dialogues with skills that strengthen rather than strain your closest connections.</p>
+                            <a href="#" class="read-more">Read more →</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-categories="self-care,mindfulness">
+                        <div class="blog-image" style="background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&h=400&fit=crop'); background-size: cover; background-position: center;">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>December 20, 2025</span>
+                                <span>•</span>
+                                <span>4 min read</span>
+                            </div>
+                            <h3>Creating a Sustainable Self-Care Routine</h3>
+                            <p class="blog-excerpt">Move beyond trendy wellness advice to build authentic self-care practices that actually work for your life.</p>
+                            <a href="#" class="read-more">Read more →</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-categories="anxiety,mindfulness">
+                        <div class="blog-image" style="background-image: url('https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=600&h=400&fit=crop'); background-size: cover; background-position: center;">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>December 12, 2025</span>
+                                <span>•</span>
+                                <span>8 min read</span>
+                            </div>
+                            <h3>Grounding Techniques for Overwhelming Moments</h3>
+                            <p class="blog-excerpt">Practical, evidence-based strategies to help you return to the present when anxiety takes over.</p>
+                            <a href="#" class="read-more">Read more →</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-categories="relationships,self-care">
+                        <div class="blog-image" style="background-image: url('https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600&h=400&fit=crop'); background-size: cover; background-position: center;">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>November 30, 2025</span>
+                                <span>•</span>
+                                <span>6 min read</span>
+                            </div>
+                            <h3>Setting Boundaries Without Guilt</h3>
+                            <p class="blog-excerpt">Learn why boundaries are an act of self-respect and how to communicate them clearly and kindly.</p>
+                            <a href="#" class="read-more">Read more →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Page -->
+    <section id="dashboard" class="page">
+        <div class="dashboard-welcome">
+            <div class="container">
+                <h1>Welcome Back!</h1>
+                <p>Your wellness journey at a glance</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="container">
+                <div class="dashboard-grid">
+                    <!-- Sidebar -->
+                    <div class="dashboard-sidebar">
+                        <!-- Profile Card -->
+                        <div class="dashboard-card">
+                            <div class="profile-image" style="background-image: url('https://i.pravatar.cc/240?img=12');"></div>
+                            <div class="profile-info">
+                                <h2 id="dashboardUserName">Loading...</h2>
+                                <p>Member since 2026</p>
+                                <div class="profile-stats">
+                                    <div class="stat-item">
+                                        <div class="stat-number">12</div>
+                                        <div class="stat-label">Sessions</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-number">3</div>
+                                        <div class="stat-label">Months</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quick Actions -->
+                        <div class="dashboard-card">
+                            <h3>Quick Actions</h3>
+                            <div class="quick-actions">
+                                <button class="action-btn">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M10 5V15M5 10H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                    Book New Session
+                                </button>
+                                <button class="action-btn">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M2.5 7.5L10 12.5L17.5 7.5M2.5 12.5L10 17.5L17.5 12.5M10 2.5L2.5 7.5L10 12.5L17.5 7.5L10 2.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    View Resources
+                                </button>
+                                <button class="action-btn">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M17 3H3C1.89543 3 1 3.89543 1 5V15C1 16.1046 1.89543 17 3 17H17C18.1046 17 19 16.1046 19 15V5C19 3.89543 18.1046 3 17 3Z" stroke="currentColor" stroke-width="1.5"/>
+                                        <path d="M1 7H19" stroke="currentColor" stroke-width="1.5"/>
+                                    </svg>
+                                    Update Payment
+                                </button>
+                                <button class="action-btn">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
+                                        <path d="M10 6V10L13 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                    </svg>
+                                    Session History
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Main Dashboard Content -->
+                    <div class="dashboard-main">
+                        <!-- Stats Overview -->
+                        <div class="dashboard-stats">
+                            <div class="stat-card">
+                                <div class="stat-card-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M8 2V5M16 2V5M3 10H21M5 4H19C20.1046 4 21 4.89543 21 6V20C21 21.1046 20.1046 22 19 22H5C3.89543 22 3 21.1046 3 20V6C3 4.89543 3.89543 4 5 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <h4>Next Session</h4>
+                                <div class="number">2 Days</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-card-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" fill="currentColor" opacity="0.3"/>
+                                    </svg>
+                                </div>
+                                <h4>Mood Score</h4>
+                                <div class="number">7.5/10</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-card-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M9 11L12 14L22 4M21 12V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V5C3 3.89543 3.89543 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <h4>Goals Completed</h4>
+                                <div class="number">8/12</div>
+                            </div>
+                        </div>
+
+                        <!-- Upcoming Appointments -->
+                        <div class="dashboard-card">
+                            <h3>Upcoming Appointments</h3>
+                            <div class="appointments-list">
+                                <div class="appointment-item">
+                                    <div class="appointment-date">
+                                        <div class="appointment-day">18</div>
+                                        <div class="appointment-month">Feb</div>
+                                    </div>
+                                    <div class="appointment-details">
+                                        <h4>Individual Therapy Session</h4>
+                                        <p class="appointment-time">
+                                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/>
+                                                <path d="M8 5V8L10 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                            </svg>
+                                            2:00 PM - 3:00 PM (Virtual)
+                                        </p>
+                                        <div class="appointment-actions">
+                                            <button class="btn-primary btn-small">Join Session</button>
+                                            <button class="btn-secondary btn-small">Reschedule</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="appointment-item">
+                                    <div class="appointment-date">
+                                        <div class="appointment-day">25</div>
+                                        <div class="appointment-month">Feb</div>
+                                    </div>
+                                    <div class="appointment-details">
+                                        <h4>Follow-up Session</h4>
+                                        <p class="appointment-time">
+                                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/>
+                                                <path d="M8 5V8L10 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                            </svg>
+                                            3:30 PM - 4:30 PM (In-Person)
+                                        </p>
+                                        <div class="appointment-actions">
+                                            <button class="btn-secondary btn-small">View Details</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Progress Tracker -->
+                        <div class="dashboard-card">
+                            <h3>Your Progress</h3>
+                            <div class="progress-tracker">
+                                <div class="progress-item">
+                                    <div class="progress-header">
+                                        <span class="progress-label">Anxiety Management</span>
+                                        <span class="progress-percentage">75%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress-item">
+                                    <div class="progress-header">
+                                        <span class="progress-label">Sleep Quality</span>
+                                        <span class="progress-percentage">60%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 60%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress-item">
+                                    <div class="progress-header">
+                                        <span class="progress-label">Mindfulness Practice</span>
+                                        <span class="progress-percentage">85%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress-item">
+                                    <div class="progress-header">
+                                        <span class="progress-label">Communication Skills</span>
+                                        <span class="progress-percentage">50%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 50%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Resources -->
+                        <div class="dashboard-card">
+                            <h3>Recommended Resources</h3>
+                            <div class="resources-grid">
+                                <div class="resource-card">
+                                    <div class="resource-icon">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                            <path d="M2 17L12 22L22 17M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                    <h4>Breathing Exercises</h4>
+                                    <p>5-minute guided practices</p>
+                                </div>
+                                <div class="resource-card">
+                                    <div class="resource-icon">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M19 3H5C3.89543 3 3 3.89543 3 5V19C3 20.1046 3.89543 21 5 21H19C20.1046 21 21 20.1046 21 19V5C21 3.89543 20.1046 3 19 3Z" stroke="currentColor" stroke-width="2"/>
+                                            <path d="M9 7H15M9 11H15M9 15H12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                        </svg>
+                                    </div>
+                                    <h4>Journal Prompts</h4>
+                                    <p>Daily reflection questions</p>
+                                </div>
+                                <div class="resource-card">
+                                    <div class="resource-icon">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                            <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                        </svg>
+                                    </div>
+                                    <h4>Meditation Timer</h4>
+                                    <p>Customizable sessions</p>
+                                </div>
+                                <div class="resource-card">
+                                    <div class="resource-icon">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M4 19.5C4 18.837 4.26339 18.2011 4.73223 17.7322C5.20107 17.2634 5.83696 17 6.5 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                            <path d="M6.5 2H20V22H6.5C5.83696 22 5.20107 21.7366 4.73223 21.2678C4.26339 20.7989 4 20.163 4 19.5V4.5C4 3.83696 4.26339 3.20107 4.73223 2.73223C5.20107 2.26339 5.83696 2 6.5 2Z" stroke="currentColor" stroke-width="2"/>
+                                        </svg>
+                                    </div>
+                                    <h4>Reading List</h4>
+                                    <p>Recommended books</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Page -->
+    <section id="contact" class="page">
+        <div class="page-hero">
+            <div class="container">
+                <h1>Get in Touch</h1>
+                <p class="page-subtitle">Ready to take the first step? I'm here to help.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Contact Information</h2>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3 8L10.89 13.26C11.2187 13.4793 11.6049 13.5963 12 13.5963C12.3951 13.5963 12.7813 13.4793 13.11 13.26L21 8M5 19H19C19.5304 19 20.0391 18.7893 20.4142 18.4142C20.7893 18.0391 21 17.5304 21 17V7C21 6.46957 20.7893 5.96086 20.4142 5.58579C20.0391 5.21071 19.5304 5 19 5H5C4.46957 5 3.96086 5.21071 3.58579 5.58579C3.21071 5.96086 3 6.46957 3 7V17C3 17.5304 3.21071 18.0391 3.58579 18.4142C3.96086 18.7893 4.46957 19 5 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Email</h3>
+                                <p><a href="/cdn-cgi/l/email-protection#abcfd985c6c2dfc8c3cec7c7ebc8cac7c6d8dbcac8ce85c8c4c6"><span class="__cf_email__" data-cfemail="680c1a4605011c0b000d0404280b0904051b18090b0d460b0705">[email&#160;protected]</span></a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3 5C3 3.89543 3.89543 3 5 3H8.27924C8.70967 3 9.09181 3.27543 9.22792 3.68377L10.7257 8.17721C10.8831 8.64932 10.6694 9.16531 10.2243 9.38787L7.96701 10.5165C9.06925 12.9612 11.0388 14.9308 13.4835 16.033L14.6121 13.7757C14.8347 13.3306 15.3507 13.1169 15.8228 13.2743L20.3162 14.7721C20.7246 14.9082 21 15.2903 21 15.7208V19C21 20.1046 20.1046 21 19 21H18C9.71573 21 3 14.2843 3 6V5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Phone</h3>
+                                <p><a href="tel:+14155551234">(415) 555-1234</a></p>
+                                <p class="small-text">Mon-Fri, 9AM-6PM PST</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13Z" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M12 22C16 18 20 14.4183 20 10C20 5.58172 16.4183 2 12 2C7.58172 2 4 5.58172 4 10C4 14.4183 8 18 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Office</h3>
+                                <p>123 Wellness Ave, Suite 200<br>San Francisco, CA 94102</p>
+                                <p class="small-text">Online sessions available statewide</p>
+                            </div>
+                        </div>
+
+                        <div class="emergency-notice">
+                            <h3>Crisis Resources</h3>
+                            <p>If you're experiencing a mental health emergency, please call 911 or go to your nearest emergency room.</p>
+                            <p><strong>988 Suicide & Crisis Lifeline:</strong> Call or text 988</p>
+                            <p><strong>Crisis Text Line:</strong> Text HOME to 741741</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <h2>Send a Message</h2>
+                        <p class="form-intro">Fill out the form below and I'll get back to you within 24 hours. Your information is private and secure.</p>
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="contactName">Name *</label>
+                                <input type="text" id="contactName" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail">Email *</label>
+                                <input type="email" id="contactEmail" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactPhone">Phone (optional)</label>
+                                <input type="tel" id="contactPhone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="contactMessage">Message *</label>
+                                <textarea id="contactMessage" name="message" rows="5" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="privacy" required>
+                                    <span>I understand that this is not a secure method for urgent matters and acknowledge the <a href="#privacy">privacy policy</a>.</span>
+                                </label>
+                            </div>
+                            <button type="submit" class="btn-primary btn-large">Send Message</button>
+                            <div id="contactFormMessage" class="form-message"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeLogin">&times;</button>
+            <div class="auth-container">
+                <h2>Welcome Back</h2>
+                <p class="auth-subtitle">Log in to access your account</p>
+                <form id="loginForm" class="auth-form">
+                    <div class="form-group">
+                        <label for="loginEmail">Email</label>
+                        <input type="email" id="loginEmail" name="email" required autocomplete="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" name="password" required autocomplete="current-password">
+                        <button type="button" class="password-toggle" data-target="loginPassword">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 4C5 4 2 10 2 10C2 10 5 16 10 16C15 16 18 10 18 10C18 10 15 4 10 4Z" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="remember">
+                            <span>Remember me</span>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn-primary btn-large btn-full">Log In</button>
+                    <div id="loginFormMessage" class="form-message"></div>
+                </form>
+                <div class="auth-footer">
+                    <a href="#forgot-password" class="forgot-link">Forgot your password?</a>
+                    <p>Don't have an account? <a href="#signup" id="switchToSignup">Create one</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeSignup">&times;</button>
+            <div class="auth-container">
+                <h2>Get Started</h2>
+                <p class="auth-subtitle">Create your account to begin your journey</p>
+                <p class="privacy-notice">Your information is private and secure.</p>
+                <form id="signupForm" class="auth-form">
+                    <div class="form-group">
+                        <label for="signupName">Full Name</label>
+                        <input type="text" id="signupName" name="name" required autocomplete="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="signupEmail">Email</label>
+                        <input type="email" id="signupEmail" name="email" required autocomplete="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="signupPassword">Password</label>
+                        <input type="password" id="signupPassword" name="password" required autocomplete="new-password">
+                        <button type="button" class="password-toggle" data-target="signupPassword">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 4C5 4 2 10 2 10C2 10 5 16 10 16C15 16 18 10 18 10C18 10 15 4 10 4Z" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                        <div id="passwordStrength" class="password-strength">
+                            <div class="strength-bar"></div>
+                            <span class="strength-text"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupConfirmPassword">Confirm Password</label>
+                        <input type="password" id="signupConfirmPassword" name="confirmPassword" required autocomplete="new-password">
+                        <button type="button" class="password-toggle" data-target="signupConfirmPassword">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 4C5 4 2 10 2 10C2 10 5 16 10 16C15 16 18 10 18 10C18 10 15 4 10 4Z" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="terms" required>
+                            <span>I agree to the <a href="#terms">Terms of Service</a> and <a href="#privacy">Privacy Policy</a></span>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn-primary btn-large btn-full">Create Account</button>
+                    <div id="signupFormMessage" class="form-message"></div>
+                </form>
+                <div class="auth-footer">
+                    <p>Already have an account? <a href="#login" id="switchToLogin">Log in</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Blog Post Modal -->
+    <div id="blogModal" class="modal">
+        <div class="modal-content blog-modal-content">
+            <button class="modal-close" id="closeBlogPost">&times;</button>
+            <div class="blog-post-full" id="blogPostContent">
+                <!-- Content will be dynamically loaded -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M16 10C16 10 12 14 12 16C12 18.2091 13.7909 20 16 20C18.2091 20 20 18.2091 20 16C20 14 16 10 16 10Z" fill="currentColor"/>
+                        </svg>
+                        <span>InnerLight</span>
+                    </div>
+                    <p class="footer-tagline">Professional therapy for a calmer, healthier you.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" data-page="home">Home</a></li>
+                        <li><a href="#about" data-page="about">About</a></li>
+                        <li><a href="#services" data-page="services">Services</a></li>
+                        <li><a href="#blog" data-page="blog">Blog</a></li>
+                        <li><a href="#dashboard" data-page="dashboard" id="footerDashboardLink" style="display: none;">Dashboard</a></li>
+                        <li><a href="#contact" data-page="contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#crisis">Crisis Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="/cdn-cgi/l/email-protection#e68294c88b8f92858e838a8aa685878a8b9596878583c885898b"><span class="__cf_email__" data-cfemail="462234682b2f32252e232a2a0625272a2b35362725236825292b">[email&#160;protected]</span></a></li>
+                        <li><a href="tel:+14155551234">(415) 555-1234</a></li>
+                        <li>San Francisco, CA</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <script src="script.js"></script>
+</body>
+</html>
